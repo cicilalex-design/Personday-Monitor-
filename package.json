@@ -1,0 +1,7 @@
+{
+  "name": "personday-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personday Monitor — single-file frontend + secure Supabase serverless functions"
+}
